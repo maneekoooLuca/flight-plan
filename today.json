@@ -1,17 +1,30 @@
 {
-  "generatedAt": "2026-11-29T23:01:45.589Z",
-  "date": "2026-11-29",
-  "dayOfWeek": "Sunday",
-  "weekNumber": 15,
-  "physics": {
-    "week": 15,
-    "cycle": 1,
-    "title": "Waves"
+  "generatedAt": "2026-12-01T07:35:02.704Z",
+  "date": "2026-12-01",
+  "dayOfWeek": "Tuesday",
+  "weekNumber": 16,
+  "chinese": {
+    "day": 21,
+    "cycle": 3,
+    "title": "Mini Test"
   },
-  "threed": {
-    "week": 15,
-    "cycle": 1,
-    "learn": "Body proportions",
-    "phase": "Sunday: apply/project"
+  "english": {
+    "day": 21,
+    "cycle": 3,
+    "title": "Situational Mock",
+    "primary": null,
+    "note": "Full situational interview mock, unscripted.",
+    "career": null
+  },
+  "optionalMath": {
+    "week": 16,
+    "title": "Probability"
+  },
+  "optionalPhysics": {
+    "week": 16,
+    "title": "Sound"
+  },
+  "atc": {
+    "skill": "Memory"
   }
 }
