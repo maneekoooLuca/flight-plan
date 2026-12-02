@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-01T07:35:02.704Z",
-  "date": "2026-12-01",
-  "dayOfWeek": "Tuesday",
+  "generatedAt": "2026-12-02T14:21:37.592Z",
+  "date": "2026-12-02",
+  "dayOfWeek": "Wednesday",
   "weekNumber": 16,
   "chinese": {
-    "day": 21,
+    "day": 22,
     "cycle": 3,
-    "title": "Mini Test"
+    "title": "Question Words"
   },
   "english": {
-    "day": 21,
+    "day": 22,
     "cycle": 3,
-    "title": "Situational Mock",
-    "primary": null,
-    "note": "Full situational interview mock, unscripted.",
-    "career": null
+    "title": "IT",
+    "primary": "Describe a technical problem you had to solve.",
+    "note": null,
+    "career": "IT"
   },
   "optionalMath": {
     "week": 16,
@@ -25,6 +25,6 @@
     "title": "Sound"
   },
   "atc": {
-    "skill": "Memory"
+    "skill": "Logic & Patterns"
   }
 }
