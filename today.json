@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-02T14:21:37.592Z",
-  "date": "2026-12-02",
-  "dayOfWeek": "Wednesday",
+  "generatedAt": "2026-12-03T18:41:19.458Z",
+  "date": "2026-12-03",
+  "dayOfWeek": "Thursday",
   "weekNumber": 16,
   "chinese": {
-    "day": 22,
+    "day": 23,
     "cycle": 3,
-    "title": "Question Words"
+    "title": "Common Verbs"
   },
   "english": {
-    "day": 22,
+    "day": 23,
     "cycle": 3,
-    "title": "IT",
-    "primary": "Describe a technical problem you had to solve.",
+    "title": "Passenger Service",
+    "primary": "How would you handle a passenger who is angry about a situation you cannot change?",
     "note": null,
-    "career": "IT"
+    "career": "Passenger Service"
   },
   "optionalMath": {
     "week": 16,
@@ -25,6 +25,6 @@
     "title": "Sound"
   },
   "atc": {
-    "skill": "Logic & Patterns"
+    "skill": "Spatial Awareness"
   }
 }
