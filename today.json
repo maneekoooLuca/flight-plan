@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-03T18:41:19.458Z",
-  "date": "2026-12-03",
-  "dayOfWeek": "Thursday",
+  "generatedAt": "2026-12-04T23:44:26.446Z",
+  "date": "2026-12-04",
+  "dayOfWeek": "Friday",
   "weekNumber": 16,
   "chinese": {
-    "day": 23,
+    "day": 24,
     "cycle": 3,
-    "title": "Common Verbs"
+    "title": "Basic Sentence Patterns"
   },
   "english": {
-    "day": 23,
+    "day": 24,
     "cycle": 3,
-    "title": "Passenger Service",
-    "primary": "How would you handle a passenger who is angry about a situation you cannot change?",
+    "title": "Cabin Crew",
+    "primary": "Why do you want to become a cabin crew member?",
     "note": null,
-    "career": "Passenger Service"
+    "career": "Cabin Crew"
   },
   "optionalMath": {
     "week": 16,
@@ -25,6 +25,6 @@
     "title": "Sound"
   },
   "atc": {
-    "skill": "Spatial Awareness"
+    "skill": "Attention & Prioritization"
   }
 }
