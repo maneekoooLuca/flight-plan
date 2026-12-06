@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-05T22:59:18.209Z",
-  "date": "2026-12-05",
-  "dayOfWeek": "Saturday",
+  "generatedAt": "2026-12-06T23:10:31.119Z",
+  "date": "2026-12-06",
+  "dayOfWeek": "Sunday",
   "weekNumber": 16,
-  "math": {
+  "physics": {
     "week": 16,
     "cycle": 1,
-    "title": "Probability"
+    "title": "Sound"
   },
   "threed": {
     "week": 16,
     "cycle": 1,
     "learn": "Combine head + body",
-    "phase": "Saturday: learn"
+    "phase": "Sunday: apply/project"
   }
 }
