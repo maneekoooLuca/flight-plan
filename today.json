@@ -1,17 +1,30 @@
 {
-  "generatedAt": "2026-12-06T23:10:31.119Z",
-  "date": "2026-12-06",
-  "dayOfWeek": "Sunday",
-  "weekNumber": 16,
-  "physics": {
-    "week": 16,
-    "cycle": 1,
-    "title": "Sound"
+  "generatedAt": "2026-12-08T05:35:14.535Z",
+  "date": "2026-12-08",
+  "dayOfWeek": "Tuesday",
+  "weekNumber": 17,
+  "chinese": {
+    "day": 26,
+    "cycle": 3,
+    "title": "Speaking Focus"
   },
-  "threed": {
-    "week": 16,
-    "cycle": 1,
-    "learn": "Combine head + body",
-    "phase": "Sunday: apply/project"
+  "english": {
+    "day": 26,
+    "cycle": 3,
+    "title": "Random Career Question",
+    "primary": null,
+    "note": "Randomly select a career: IT, Passenger Service, Cabin Crew, ATC.",
+    "career": null
+  },
+  "optionalMath": {
+    "week": 17,
+    "title": "Mental Math"
+  },
+  "optionalPhysics": {
+    "week": 17,
+    "title": "Electric Charge"
+  },
+  "atc": {
+    "skill": "Memory"
   }
 }
