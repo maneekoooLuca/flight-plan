@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-08T05:35:14.535Z",
-  "date": "2026-12-08",
-  "dayOfWeek": "Tuesday",
+  "generatedAt": "2026-12-09T02:25:11.187Z",
+  "date": "2026-12-09",
+  "dayOfWeek": "Wednesday",
   "weekNumber": 17,
   "chinese": {
-    "day": 26,
+    "day": 27,
     "cycle": 3,
-    "title": "Speaking Focus"
+    "title": "Full HSK1 Review"
   },
   "english": {
-    "day": 26,
+    "day": 27,
     "cycle": 3,
-    "title": "Random Career Question",
+    "title": "Deep Interview Day",
     "primary": null,
-    "note": "Randomly select a career: IT, Passenger Service, Cabin Crew, ATC.",
+    "note": "Randomly select previous questions. Answer without preparation.",
     "career": null
   },
   "optionalMath": {
@@ -25,6 +25,6 @@
     "title": "Electric Charge"
   },
   "atc": {
-    "skill": "Memory"
+    "skill": "Logic & Patterns"
   }
 }
