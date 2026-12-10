@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-09T02:25:11.187Z",
-  "date": "2026-12-09",
-  "dayOfWeek": "Wednesday",
+  "generatedAt": "2026-12-10T06:41:45.147Z",
+  "date": "2026-12-10",
+  "dayOfWeek": "Thursday",
   "weekNumber": 17,
   "chinese": {
-    "day": 27,
+    "day": 28,
     "cycle": 3,
-    "title": "Full HSK1 Review"
+    "title": "HSK1 Mini Mock"
   },
   "english": {
-    "day": 27,
+    "day": 28,
     "cycle": 3,
-    "title": "Deep Interview Day",
+    "title": "Full Mock Interview",
     "primary": null,
-    "note": "Randomly select previous questions. Answer without preparation.",
+    "note": "Introduction, Behavioral, Situational, Career-specific, Deep follow-up.",
     "career": null
   },
   "optionalMath": {
@@ -25,6 +25,6 @@
     "title": "Electric Charge"
   },
   "atc": {
-    "skill": "Logic & Patterns"
+    "skill": "Spatial Awareness"
   }
 }
