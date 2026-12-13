@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-12T08:39:57.775Z",
-  "date": "2026-12-12",
-  "dayOfWeek": "Saturday",
+  "generatedAt": "2026-12-13T06:48:36.223Z",
+  "date": "2026-12-13",
+  "dayOfWeek": "Sunday",
   "weekNumber": 17,
-  "math": {
+  "physics": {
     "week": 17,
     "cycle": 1,
-    "title": "Mental Math"
+    "title": "Electric Charge"
   },
   "threed": {
     "week": 17,
     "cycle": 1,
     "learn": "Hair",
-    "phase": "Saturday: learn"
+    "phase": "Sunday: apply/project"
   }
 }
