@@ -1,17 +1,30 @@
 {
-  "generatedAt": "2026-12-13T06:48:36.223Z",
-  "date": "2026-12-13",
-  "dayOfWeek": "Sunday",
-  "weekNumber": 17,
-  "physics": {
-    "week": 17,
-    "cycle": 1,
-    "title": "Electric Charge"
+  "generatedAt": "2026-12-14T06:58:50.056Z",
+  "date": "2026-12-14",
+  "dayOfWeek": "Monday",
+  "weekNumber": 18,
+  "chinese": {
+    "day": 2,
+    "cycle": 4,
+    "title": "Numbers & Age"
   },
-  "threed": {
-    "week": 17,
-    "cycle": 1,
-    "learn": "Hair",
-    "phase": "Sunday: apply/project"
+  "english": {
+    "day": 2,
+    "cycle": 4,
+    "title": "Education",
+    "primary": "Why did you choose your field of study?",
+    "note": null,
+    "career": null
+  },
+  "optionalMath": {
+    "week": 18,
+    "title": "Numerical Reasoning"
+  },
+  "optionalPhysics": {
+    "week": 18,
+    "title": "Current"
+  },
+  "atc": {
+    "skill": "Mental Math"
   }
 }
