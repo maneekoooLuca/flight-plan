@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-16T23:22:46.594Z",
-  "date": "2026-12-16",
-  "dayOfWeek": "Wednesday",
+  "generatedAt": "2026-12-17T21:02:56.623Z",
+  "date": "2026-12-17",
+  "dayOfWeek": "Thursday",
   "weekNumber": 18,
   "chinese": {
-    "day": 4,
+    "day": 5,
     "cycle": 4,
-    "title": "Country & Nationality"
+    "title": "Jobs & Occupations"
   },
   "english": {
-    "day": 4,
+    "day": 5,
     "cycle": 4,
-    "title": "Weaknesses",
-    "primary": "What is your greatest weakness?",
+    "title": "Career Goals",
+    "primary": "Where do you see yourself in five years?",
     "note": null,
     "career": null
   },
@@ -25,6 +25,6 @@
     "title": "Current"
   },
   "atc": {
-    "skill": "Logic & Patterns"
+    "skill": "Spatial Awareness"
   }
 }
