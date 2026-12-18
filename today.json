@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-17T21:02:56.623Z",
-  "date": "2026-12-17",
-  "dayOfWeek": "Thursday",
+  "generatedAt": "2026-12-18T21:00:59.020Z",
+  "date": "2026-12-18",
+  "dayOfWeek": "Friday",
   "weekNumber": 18,
   "chinese": {
-    "day": 5,
+    "day": 6,
     "cycle": 4,
-    "title": "Jobs & Occupations"
+    "title": "Week 1 Review"
   },
   "english": {
-    "day": 5,
+    "day": 6,
     "cycle": 4,
-    "title": "Career Goals",
-    "primary": "Where do you see yourself in five years?",
+    "title": "Challenge",
+    "primary": "Tell me about a challenge you faced.",
     "note": null,
     "career": null
   },
@@ -25,6 +25,6 @@
     "title": "Current"
   },
   "atc": {
-    "skill": "Spatial Awareness"
+    "skill": "Attention & Prioritization"
   }
 }
