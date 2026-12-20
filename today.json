@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-19T20:09:54.396Z",
-  "date": "2026-12-19",
-  "dayOfWeek": "Saturday",
+  "generatedAt": "2026-12-20T20:30:51.369Z",
+  "date": "2026-12-20",
+  "dayOfWeek": "Sunday",
   "weekNumber": 18,
-  "math": {
+  "physics": {
     "week": 18,
     "cycle": 1,
-    "title": "Numerical Reasoning"
+    "title": "Current"
   },
   "threed": {
     "week": 18,
     "cycle": 1,
     "learn": "Clothes",
-    "phase": "Saturday: learn"
+    "phase": "Sunday: apply/project"
   }
 }
