@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-24T21:54:23.132Z",
-  "date": "2026-12-24",
-  "dayOfWeek": "Thursday",
+  "generatedAt": "2026-12-25T21:53:44.641Z",
+  "date": "2026-12-25",
+  "dayOfWeek": "Friday",
   "weekNumber": 19,
   "chinese": {
-    "day": 10,
+    "day": 11,
     "cycle": 4,
-    "title": "Daily Routine"
+    "title": "Food & Drinks"
   },
   "english": {
-    "day": 10,
+    "day": 11,
     "cycle": 4,
-    "title": "Mistakes",
-    "primary": "Tell me about a mistake you made.",
+    "title": "Conflict",
+    "primary": "Tell me about a conflict you experienced.",
     "note": null,
     "career": null
   },
@@ -25,6 +25,6 @@
     "title": "Voltage & Resistance"
   },
   "atc": {
-    "skill": "Spatial Awareness"
+    "skill": "Attention & Prioritization"
   }
 }
