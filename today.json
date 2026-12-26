@@ -1,30 +1,17 @@
 {
-  "generatedAt": "2026-12-25T21:53:44.641Z",
-  "date": "2026-12-25",
-  "dayOfWeek": "Friday",
+  "generatedAt": "2026-12-26T20:43:24.839Z",
+  "date": "2026-12-26",
+  "dayOfWeek": "Saturday",
   "weekNumber": 19,
-  "chinese": {
-    "day": 11,
-    "cycle": 4,
-    "title": "Food & Drinks"
-  },
-  "english": {
-    "day": 11,
-    "cycle": 4,
-    "title": "Conflict",
-    "primary": "Tell me about a conflict you experienced.",
-    "note": null,
-    "career": null
-  },
-  "optionalMath": {
+  "math": {
     "week": 19,
+    "cycle": 1,
     "title": "Pattern Recognition"
   },
-  "optionalPhysics": {
+  "threed": {
     "week": 19,
-    "title": "Voltage & Resistance"
-  },
-  "atc": {
-    "skill": "Attention & Prioritization"
+    "cycle": 1,
+    "learn": "Accessories",
+    "phase": "Saturday: learn"
   }
 }
