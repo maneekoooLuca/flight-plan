@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-26T20:43:24.839Z",
-  "date": "2026-12-26",
-  "dayOfWeek": "Saturday",
+  "generatedAt": "2026-12-27T21:19:44.833Z",
+  "date": "2026-12-27",
+  "dayOfWeek": "Sunday",
   "weekNumber": 19,
-  "math": {
+  "physics": {
     "week": 19,
     "cycle": 1,
-    "title": "Pattern Recognition"
+    "title": "Voltage & Resistance"
   },
   "threed": {
     "week": 19,
     "cycle": 1,
     "learn": "Accessories",
-    "phase": "Saturday: learn"
+    "phase": "Sunday: apply/project"
   }
 }
