@@ -1,17 +1,30 @@
 {
-  "generatedAt": "2026-12-27T21:19:44.833Z",
-  "date": "2026-12-27",
-  "dayOfWeek": "Sunday",
-  "weekNumber": 19,
-  "physics": {
-    "week": 19,
-    "cycle": 1,
-    "title": "Voltage & Resistance"
+  "generatedAt": "2026-12-29T00:54:14.814Z",
+  "date": "2026-12-29",
+  "dayOfWeek": "Tuesday",
+  "weekNumber": 20,
+  "chinese": {
+    "day": 13,
+    "cycle": 4,
+    "title": "Week 2 Review"
   },
-  "threed": {
-    "week": 19,
-    "cycle": 1,
-    "learn": "Accessories",
-    "phase": "Sunday: apply/project"
+  "english": {
+    "day": 13,
+    "cycle": 4,
+    "title": "Prioritization",
+    "primary": "How do you handle multiple tasks at the same time?",
+    "note": null,
+    "career": null
+  },
+  "optionalMath": {
+    "week": 20,
+    "title": "Mixed Problem Solving"
+  },
+  "optionalPhysics": {
+    "week": 20,
+    "title": "Circuits"
+  },
+  "atc": {
+    "skill": "Memory"
   }
 }
