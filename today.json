@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-30T22:43:00.086Z",
-  "date": "2026-12-30",
-  "dayOfWeek": "Wednesday",
+  "generatedAt": "2026-12-31T22:34:26.017Z",
+  "date": "2026-12-31",
+  "dayOfWeek": "Thursday",
   "weekNumber": 20,
   "chinese": {
-    "day": 14,
+    "day": 15,
     "cycle": 4,
-    "title": "Mini Test"
+    "title": "Places"
   },
   "english": {
-    "day": 14,
+    "day": 15,
     "cycle": 4,
-    "title": "Behavioral Mock",
-    "primary": null,
-    "note": "Randomly select from: Challenge, Teamwork, Mistake, Conflict, Learning.",
+    "title": "Pressure",
+    "primary": "How do you handle pressure?",
+    "note": null,
     "career": null
   },
   "optionalMath": {
@@ -25,6 +25,6 @@
     "title": "Circuits"
   },
   "atc": {
-    "skill": "Logic & Patterns"
+    "skill": "Spatial Awareness"
   }
 }
