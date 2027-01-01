@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-31T22:34:26.017Z",
-  "date": "2026-12-31",
-  "dayOfWeek": "Thursday",
+  "generatedAt": "2027-01-01T22:38:10.868Z",
+  "date": "2027-01-01",
+  "dayOfWeek": "Friday",
   "weekNumber": 20,
   "chinese": {
-    "day": 15,
+    "day": 16,
     "cycle": 4,
-    "title": "Places"
+    "title": "Location"
   },
   "english": {
-    "day": 15,
+    "day": 16,
     "cycle": 4,
-    "title": "Pressure",
-    "primary": "How do you handle pressure?",
+    "title": "Serious Mistake",
+    "primary": "What would you do if you made a serious mistake?",
     "note": null,
     "career": null
   },
@@ -25,6 +25,6 @@
     "title": "Circuits"
   },
   "atc": {
-    "skill": "Spatial Awareness"
+    "skill": "Attention & Prioritization"
   }
 }
